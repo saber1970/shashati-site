@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saber1970.github.io/shashati-site/sitemap.xml
