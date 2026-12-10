@@ -51,7 +51,7 @@ your name.
 
 ## 3. Before you publish — three edits
 
-1. **Contact address.** Every page shows `info@example.com`. Replace it with your real
+1. **Contact address.** Every page shows `nividiapoco@gmail.com`. Replace it with your real
    address (search and replace in all `.html` files, or tell me and I will rebuild).
 2. **Site URL.** `sitemap.xml`, `robots.txt` and the canonical/hreflang tags use
    `https://example.com`. Replace with your real address so search engines index the
